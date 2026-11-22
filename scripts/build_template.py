@@ -8,13 +8,18 @@ this runs once, the template is the hand-edited prose layer and plugins.json
 is the data layer; generate_readme.py merges them.
 """
 
-import json, re
+import json, re, sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 README = REPO / "README.md"
 DATA = json.load(open(REPO / "data" / "plugins.json"))
 OUT = REPO / "README.template.md"
+if OUT.exists() and "--force" not in sys.argv:
+    sys.exit(
+        f"{OUT} exists and holds the hand-edited prose; this one-time script would "
+        "overwrite it from README.md. Pass --force only to re-bootstrap."
+    )
 
 CATS = DATA["categories"]
 lines = README.read_text().splitlines()

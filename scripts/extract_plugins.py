@@ -12,10 +12,14 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 README = REPO / "README.md"
-MANIFEST = (
-    Path(sys.argv[1]) if len(sys.argv) > 1 else None
-)  # optional marketplace.json for slugs
+ARGS = [a for a in sys.argv[1:] if a != "--force"]
+MANIFEST = Path(ARGS[0]) if ARGS else None  # optional marketplace.json for slugs
 OUT = REPO / "data" / "plugins.json"
+if OUT.exists() and "--force" not in sys.argv:
+    sys.exit(
+        f"{OUT} exists and is the source of truth; this one-time extractor would "
+        "overwrite it from README.md. Pass --force only to re-bootstrap."
+    )
 
 META_SECTIONS = {
     "Contents",

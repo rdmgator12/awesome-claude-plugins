@@ -16,16 +16,11 @@ If a description or use case is missing detail or could be more helpful, submit 
 If a plugin is in the wrong category, submit a PR moving it.
 
 ### Field Reports
-Tested a plugin and have real-world notes? Add a brief field report below the plugin entry:
-
-```markdown
-- [Plugin Name](https://link) - Description. *Use case: ...*
-  > **Field report:** One paragraph on what worked, what didn't, what surprised you. Be specific.
-```
+Tested a plugin and have real-world notes? Open an issue or PR with one paragraph on what worked, what didn't, what surprised you. Be specific. (The README is generated, so field reports land through the data file; the entry schema grows a field when the first report is accepted.)
 
 ## Entry format
 
-Each entry must follow this exact format and live in the appropriate category, alphabetized:
+Each entry renders in this exact format, in its category, alphabetized by the generator. You edit `data/plugins.json`, not the README (see [How this list is generated](#how-this-list-is-generated)):
 
 ```
 - [Plugin Name](https://link) - One-sentence description ending with a period. *Use case: Concrete usage scenario, second scenario.* (Surface)
@@ -45,7 +40,7 @@ Each entry must follow this exact format and live in the appropriate category, a
 - Use cases should be specific and practical, not marketing copy.
 - Only add plugins that are publicly listed at [claude.com/plugins](https://claude.com/plugins). For general MCP servers not yet packaged as plugins, see [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers).
 - Plugins that appear in the Claude app's directory only as **Community** plugins, and not at claude.com/plugins, are out of scope.
-- Maintain alphabetical order within categories.
+- Alphabetical order within categories is applied by the generator.
 - Don't include install counts — they're volatile. The "Last updated" header is the snapshot.
 
 ### Removing vs. re-tagging
@@ -62,7 +57,9 @@ To add, edit, or move a plugin:
 2. Regenerate: `python3 scripts/generate_readme.py`
 3. Commit the changed `data/plugins.json`, `README.md`, and `INSTALL.md` together.
 
-CI runs `python3 scripts/generate_readme.py --check` and fails if the generated files are out of sync with the data — so a hand-edited README won't merge.
+The generator validates the data before it writes anything and names the offending entry when it fails: entry shape, HTTPS links to a plain domain name, slug format (the slug becomes the install command in `INSTALL.md`), no links, URLs, HTML or hidden characters inside a description or use case, and no duplicate names, links or slugs.
+
+CI runs `python3 scripts/generate_readme.py --check` and fails if the generated files are out of sync with the data — so a hand-edited README won't merge. It also runs `--selftest`, which proves the validator still catches planted defects.
 
 ## Regular Updates
 
