@@ -6,7 +6,7 @@ One-line install for every Claude Code plugin in the official `claude-plugins-of
 /plugin install <name>@claude-plugins-official
 ```
 
-312 plugins:
+314 plugins:
 
 | Plugin | Category | Install |
 | --- | --- | --- |
@@ -18,7 +18,6 @@ One-line install for every Claude Code plugin in the official `claude-plugins-of
 | Aikido Security | Code Quality and Review | `/plugin install aikido@claude-plugins-official` |
 | Airtable | Data and Databases | `/plugin install airtable@claude-plugins-official` |
 | Airwallex AgentOS | Finance and Accounting | `/plugin install airwallex-agentos@claude-plugins-official` |
-| Airwallex Dev | Payments and Billing | `/plugin install airwallex-dev@claude-plugins-official` |
 | Aiven | Data and Databases | `/plugin install aiven@claude-plugins-official` |
 | AlloyDB | Data and Databases | `/plugin install alloydb@claude-plugins-official` |
 | AlloyDB Omni | Data and Databases | `/plugin install alloydb-omni@claude-plugins-official` |
@@ -65,6 +64,7 @@ One-line install for every Claude Code plugin in the official `claude-plugins-of
 | Carta crm | CRM and Sales | `/plugin install carta-crm@claude-plugins-official` |
 | Carta investors | Finance and Accounting | `/plugin install carta-investors@claude-plugins-official` |
 | Catalyst by Zoho | Cloud and Infrastructure | `/plugin install catalyst-by-zoho@claude-plugins-official` |
+| Champion Kit | Education and Learning | `/plugin install champion-kit@claude-plugins-official` |
 | Chrome DevTools | Browser Automation | `/plugin install chrome-devtools-mcp@claude-plugins-official` |
 | Chronograph GP | Finance and Accounting | `/plugin install chronograph-gp@claude-plugins-official` |
 | Chronograph LP | Finance and Accounting | `/plugin install chronograph-lp@claude-plugins-official` |
@@ -257,7 +257,7 @@ One-line install for every Claude Code plugin in the official `claude-plugins-of
 | Salesforce Development | Platforms and SaaS | `/plugin install salesforce-development@claude-plugins-official` |
 | Sanity | Design and Creative | `/plugin install sanity@claude-plugins-official` |
 | SAP CDS / CAP | Developer Workflows | `/plugin install cds-mcp@claude-plugins-official` |
-| SAP Fiori | Developer Workflows | `/plugin install sap-fiori-mcp-server@claude-plugins-official` |
+| SAP Fiori | Developer Workflows | `/plugin install sap-ux-fiori-tools@claude-plugins-official` |
 | SAP HANA CLI | Data and Databases | `/plugin install sap-hana-cli@claude-plugins-official` |
 | SAP Mobile Development Kit | Developer Workflows | `/plugin install sap-mdk-server@claude-plugins-official` |
 | Save to Spotify | Design and Creative | `/plugin install save-to-spotify@claude-plugins-official` |
@@ -295,6 +295,7 @@ One-line install for every Claude Code plugin in the official `claude-plugins-of
 | TeamCity CLI | Developer Workflows | `/plugin install teamcity-cli@claude-plugins-official` |
 | telegram | Communication and Messaging | `/plugin install telegram@claude-plugins-official` |
 | Terraform | Cloud and Infrastructure | `/plugin install terraform@claude-plugins-official` |
+| Theme Examples | Design and Creative | `/plugin install theme-examples@claude-plugins-official` |
 | Together AI Skills | AI Development and Agents | `/plugin install togetherai-skills@claude-plugins-official` |
 | Twilio developer kit | Communication and Messaging | `/plugin install twilio-developer-kit@claude-plugins-official` |
 | TypeScript LSP | Language Servers | `/plugin install typescript-lsp@claude-plugins-official` |
@@ -314,6 +315,7 @@ One-line install for every Claude Code plugin in the official `claude-plugins-of
 | Wingspan | Payments and Billing | `/plugin install wingspan@claude-plugins-official` |
 | Wix | Cloud and Infrastructure | `/plugin install wix@claude-plugins-official` |
 | WorkOS | Security | `/plugin install workos@claude-plugins-official` |
+| Xcode | Developer Workflows | `/plugin install xcode@claude-plugins-official` |
 | You.com Agent Skills | AI Development and Agents | `/plugin install youdotcom-agent-skills@claude-plugins-official` |
 | Zapier | Platforms and SaaS | `/plugin install zapier@claude-plugins-official` |
 | Zilliz | Data and Databases | `/plugin install zilliz@claude-plugins-official` |

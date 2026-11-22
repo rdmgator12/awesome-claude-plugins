@@ -555,7 +555,7 @@
     },
     {
       "name": "Railway",
-      "url": "https://railway.app",
+      "url": "https://railway.com",
       "category": "Cloud and Infrastructure",
       "surfaces": [
         "Claude Code",
@@ -581,7 +581,7 @@
     },
     {
       "name": "Terraform",
-      "url": "https://www.terraform.io",
+      "url": "https://developer.hashicorp.com/terraform",
       "category": "Cloud and Infrastructure",
       "surfaces": [
         "Claude Code",
@@ -889,7 +889,7 @@
     },
     {
       "name": "Zoom",
-      "url": "https://zoom.us",
+      "url": "https://www.zoom.com",
       "category": "Communication and Messaging",
       "surfaces": [
         "Claude Code",
@@ -966,7 +966,7 @@
     },
     {
       "name": "monday CRM",
-      "url": "https://monday.com/crm",
+      "url": "https://mondaycrm.ai",
       "category": "CRM and Sales",
       "surfaces": [
         "Claude Code",
@@ -1285,7 +1285,7 @@
     },
     {
       "name": "Data",
-      "url": "https://claude.com/plugins#data-cowork",
+      "url": "https://claude.com/marketplace/plugins/data",
       "category": "Data and Databases",
       "surfaces": [
         "Claude Code",
@@ -1463,7 +1463,7 @@
     },
     {
       "name": "Neon",
-      "url": "https://neon.tech",
+      "url": "https://neon.com",
       "category": "Data and Databases",
       "surfaces": [
         "Claude Code",
@@ -1862,7 +1862,7 @@
     },
     {
       "name": "Runway Dev",
-      "url": "https://runwayml.com",
+      "url": "https://runway.com",
       "category": "Design and Creative",
       "surfaces": [
         "Claude Code",
@@ -2108,7 +2108,7 @@
     },
     {
       "name": "Modern Web Guidance",
-      "url": "https://goo.gle/modern-web-guidance",
+      "url": "https://developer.chrome.com/docs/modern-web-guidance",
       "category": "Developer Workflows",
       "surfaces": [
         "Claude Code",
@@ -2192,7 +2192,7 @@
         "Cowork"
       ],
       "anthropic": false,
-      "slug": "sap-fiori-mcp-server",
+      "slug": "sap-ux-fiori-tools",
       "description": "Build and modify SAP Fiori applications with AI assistance.",
       "use_case": "Fiori app development, UI adaptation, Fiori tooling automation."
     },
@@ -2523,7 +2523,7 @@
     },
     {
       "name": "Boltz",
-      "url": "https://boltz.bio",
+      "url": "https://boltz.com",
       "category": "Healthcare and Life Sciences",
       "surfaces": [
         "Claude Code",
@@ -2548,7 +2548,7 @@
     },
     {
       "name": "Claude for Healthcare",
-      "url": "https://claude.com/plugins#claude-for-healthcare",
+      "url": "https://github.com/anthropics/healthcare",
       "category": "Healthcare and Life Sciences",
       "surfaces": [
         "Cowork"
@@ -2704,7 +2704,7 @@
     },
     {
       "name": "Go LSP (gopls)",
-      "url": "https://claude.com/plugins#go-lsp",
+      "url": "https://claude.com/marketplace/plugins/gopls-lsp",
       "category": "Language Servers",
       "surfaces": [
         "Claude Code"
@@ -2716,7 +2716,7 @@
     },
     {
       "name": "Java LSP (Eclipse JDT.LS)",
-      "url": "https://claude.com/plugins#java-lsp",
+      "url": "https://claude.com/marketplace/plugins/jdtls-lsp",
       "category": "Language Servers",
       "surfaces": [
         "Claude Code"
@@ -3737,7 +3737,7 @@
     },
     {
       "name": "Notion",
-      "url": "https://www.notion.so",
+      "url": "https://www.notion.com",
       "category": "Productivity and Documents",
       "surfaces": [
         "Claude Code",
@@ -4145,7 +4145,7 @@
     },
     {
       "name": "Plugin Developer Toolkit",
-      "url": "https://claude.com/plugins#plugin-developer-toolkit",
+      "url": "https://claude.com/marketplace/plugins/plugin-dev",
       "category": "Skills Authoring",
       "surfaces": [
         "Claude Code",
@@ -4168,19 +4168,6 @@
       "slug": "skill-creator",
       "description": "Create, improve, and measure skills covering creation, updating, evaluation, and benchmarking performance.",
       "use_case": "Skill authoring, skill-performance evaluation, benchmarking before publishing."
-    },
-    {
-      "name": "Airwallex Dev",
-      "url": "https://www.airwallex.com/docs",
-      "category": "Payments and Billing",
-      "surfaces": [
-        "Claude Code",
-        "Cowork"
-      ],
-      "anthropic": false,
-      "slug": "airwallex-dev",
-      "description": "Generates checkout, card-element, onboarding, and subscription-billing code for Airwallex payment integrations and wires it into a project.",
-      "use_case": "Wiring a hosted payment page into a checkout flow, generating subscription-billing code, scaffolding supplier onboarding against Airwallex APIs."
     },
     {
       "name": "Aiven",
@@ -4346,30 +4333,6 @@
       "slug": null,
       "description": "MCP server from the National Library of Medicine for searching biomedical literature and research articles.",
       "use_case": "Searching biomedical literature by topic and date range, pulling abstracts for a journal-club packet, checking whether a claim has recent citations."
-    },
-    {
-      "name": "Scientific Problem Selection",
-      "url": "https://claude.com/plugins#scientific-problem-selection",
-      "category": "Healthcare and Life Sciences",
-      "surfaces": [
-        "Cowork"
-      ],
-      "anthropic": false,
-      "slug": null,
-      "description": "Framework for scientific problem selection and research strategy decisions based on the Fischbach and Walsh methodology.",
-      "use_case": "Stress-testing a proposed research direction against selection criteria, ranking candidate projects before committing a lab year."
-    },
-    {
-      "name": "Clinical Trial Protocol",
-      "url": "https://claude.com/plugins#clinical-trial-protocol",
-      "category": "Healthcare and Life Sciences",
-      "surfaces": [
-        "Cowork"
-      ],
-      "anthropic": false,
-      "slug": null,
-      "description": "Generate FDA and NIH-compliant clinical trial protocols for medical devices or drugs.",
-      "use_case": "Drafting a protocol skeleton for a device study, generating inclusion criteria language, structuring endpoints for an NIH submission."
     },
     {
       "name": "ActiveCampaign",
@@ -5502,18 +5465,6 @@
       "use_case": "Production debugging, gcQL query building, Kubernetes observability."
     },
     {
-      "name": "Gumlet",
-      "url": "https://claude.com/marketplace/plugins/gumlet",
-      "category": "Design and Creative",
-      "surfaces": [
-        "Claude Code"
-      ],
-      "anthropic": false,
-      "slug": null,
-      "description": "Connect to Gumlet video workspaces, assets, live streams, and insights over OAuth.",
-      "use_case": "Video asset management, live stream checks, viewing analytics."
-    },
-    {
       "name": "Handsontable Skills",
       "url": "https://claude.com/marketplace/plugins/handsontable-skills",
       "category": "Developer Workflows",
@@ -6067,18 +6018,6 @@
       "use_case": "Global payroll checks, time-off requests, contractor management."
     },
     {
-      "name": "Replo",
-      "url": "https://claude.com/marketplace/plugins/replo",
-      "category": "Marketing and Web",
-      "surfaces": [
-        "Cowork"
-      ],
-      "anthropic": false,
-      "slug": null,
-      "description": "Run ecommerce work in your Replo workspace: find projects, products, and performance data, and build or update storefront pages with Replo Agent.",
-      "use_case": "Landing page builds, storefront updates, store performance review."
-    },
-    {
       "name": "Riskified Beacon Integration",
       "url": "https://claude.com/marketplace/plugins/riskified-beacon-integration",
       "category": "Security",
@@ -6570,6 +6509,210 @@
       "slug": null,
       "description": "Weather API, raster maps, MapsGL, and webhooks: build request URLs, generate map images and tiles, and set up push data.",
       "use_case": "Weather data integration, map tile generation, weather alerts."
+    },
+    {
+      "name": "Opsera DevSecOps",
+      "url": "https://agent.opsera.ai",
+      "category": "Security",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Opsera's DevSecOps agent for architecture analysis, security scanning, compliance auditing, and SQL security checks on a codebase.",
+      "use_case": "Pre-commit security scans, compliance audits, SQL security review."
+    },
+    {
+      "name": "FullEnrich",
+      "url": "https://fullenrich.com",
+      "category": "CRM and Sales",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Find prospects, enrich verified emails and phone numbers through waterfall enrichment across 25+ data providers, and export results to CSV or JSON, with nine guided skills.",
+      "use_case": "Prospect list building, CSV contact enrichment, meeting prep."
+    },
+    {
+      "name": "RingCentral",
+      "url": "https://developers.ringcentral.com/mcp/solutions/claude/",
+      "category": "Communication and Messaging",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Work with a RingCentral phone and Team Chat account to check calls, voicemail, SMS, and faxes, look up colleagues, post Team Chat messages, and manage tasks, notes, and events.",
+      "use_case": "Call recaps, voicemail and fax triage, Team Chat posting."
+    },
+    {
+      "name": "WeInc",
+      "url": "https://we.inc",
+      "category": "Marketing and Web",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Plan, start, and polish websites with WeInc by writing a full brief, starting the build, and running a pre-launch check.",
+      "use_case": "Website briefs, agency client onboarding, pre-launch checklists."
+    },
+    {
+      "name": "Dataiku Headless",
+      "url": "https://github.com/dataiku/dataiku-headless",
+      "category": "Data and Databases",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Connect an agent to Dataiku to inspect projects, datasets, recipes, ML, and agents with typed MCP tools, and drive Dataiku Cobuild to build project-level assets.",
+      "use_case": "Project and dataset inspection, recipe review, asset builds with Cobuild."
+    },
+    {
+      "name": "Amadeus Travel Builder",
+      "url": "https://github.com/AmadeusITGroup/amadeus-travel-toolkit",
+      "category": "Platforms and SaaS",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Build travel features on live Amadeus data with Travel Builder APIs for flight search, tour and activity recommendations, real-time pricing and booking links, and airport and city lookup.",
+      "use_case": "Flight search features, activity recommendations, airport and city lookup."
+    },
+    {
+      "name": "Cortex AppSec (Palo Alto Networks)",
+      "url": "https://www.paloaltonetworks.com/cortex",
+      "category": "Security",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Real-time SAST guardrails and supply chain package risk enrichment as code is written, powered by Cortex AppSec.",
+      "use_case": "Catching insecure code as it is written, vetting new dependencies, supply chain risk checks."
+    },
+    {
+      "name": "DoubleVerify",
+      "url": "https://claude.com/marketplace/plugins/doubleverify",
+      "category": "Marketing and Web",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Beta plugin for DoubleVerify's agentic capabilities, connecting to DV campaign performance data, insights, recommendations, and workflows.",
+      "use_case": "Campaign performance reporting, insight summaries, recommendation review."
+    },
+    {
+      "name": "Infor Industry AI for Claude",
+      "url": "https://github.com/infor-cloud/infor-industry-ai-for-claude",
+      "category": "Business Operations",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Skills for buyers, production planners, and customer service reps in Infor M3, working on live M3 data with every change behind an explicit yes; requires the M3 connector.",
+      "use_case": "Delayed purchase order impact analysis, at-risk manufacturing orders, rush order handling."
+    },
+    {
+      "name": "Claude for Manufacturing",
+      "url": "https://claude.com/marketplace/plugins/claude-for-manufacturing",
+      "category": "Business Operations",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": true,
+      "slug": null,
+      "description": "Skills for plant work: joining exports and systems into one dataset, quoting make-to-order jobs from drawings, writing nonconformances and 8Ds, diagnosing breakdowns, and reporting the morning numbers.",
+      "use_case": "RFQ-to-quote builds, nonconformance and 8D write-ups, daily production reports."
+    },
+    {
+      "name": "Theme Examples",
+      "url": "https://claude.com/marketplace/plugins/theme-examples",
+      "category": "Design and Creative",
+      "surfaces": [
+        "Claude Code"
+      ],
+      "anthropic": true,
+      "slug": "theme-examples",
+      "description": "Example plugin to read, copy, and change, with animated backdrops and frosted-glass panels behind the chat in the Claude desktop app, one per project or per session.",
+      "use_case": "Learning how a theme plugin is built, per-project backdrops, custom theme starting points."
+    },
+    {
+      "name": "NumbersGame",
+      "url": "https://www.numbersgame.xyz",
+      "category": "Finance and Accounting",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "QuickBooks Online and Xero bookkeeping through the NumbersGame MCP servers and Wizard skill, covering month-end close, book reviews, bank feed coding, reconciliations, and client reports.",
+      "use_case": "Month-end close, bank feed coding, client report preparation."
+    },
+    {
+      "name": "AWS Continuum",
+      "url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-continuum",
+      "category": "Security",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Discover, prioritize, validate, and remediate security risks across the software development lifecycle with AWS Continuum, driving each real risk to a tested fix.",
+      "use_case": "Security risk triage, validated fixes, security status reporting."
+    },
+    {
+      "name": "Orbit by Postman API and MCP Server",
+      "url": "https://github.com/Postman-Devrel/orbit-claudecode-plugin",
+      "category": "Developer Workflows",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Discover APIs with Postman Orbit, an agent-friendly search API designed for AI-powered app design.",
+      "use_case": "Finding an API for a feature idea, comparing candidate APIs during app design."
+    },
+    {
+      "name": "Operations (Financial Services)",
+      "url": "https://claude.com/marketplace/plugins/operations-anthropics",
+      "category": "Finance and Accounting",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": true,
+      "slug": null,
+      "description": "Operational workflows for financial services covering KYC document parsing and rules-grid evaluation.",
+      "use_case": "Parsing onboarding documents, evaluating KYC rules grids."
+    },
+    {
+      "name": "Champion Kit",
+      "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/champion-kit",
+      "category": "Education and Learning",
+      "surfaces": [
+        "Claude Code"
+      ],
+      "anthropic": true,
+      "slug": "champion-kit",
+      "description": "Help Claude Code champions run hackathons and office hours, find patterns worth sharing, help teammates climb the steps of AI adoption, and write a shareable AI maturity report.",
+      "use_case": "Internal hackathons, office hours, AI maturity reports."
+    },
+    {
+      "name": "Xcode",
+      "url": "https://developer.apple.com/xcode/",
+      "category": "Developer Workflows",
+      "surfaces": [
+        "Claude Code"
+      ],
+      "anthropic": false,
+      "slug": "xcode",
+      "description": "Work with Xcode projects from Claude Code to build, run, and test schemes, render SwiftUI previews, drive simulators and devices, read build logs and diagnostics, and search Apple developer documentation, by Apple.",
+      "use_case": "Building and testing schemes, SwiftUI preview rendering, simulator runs."
     }
   ]
 }

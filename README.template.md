@@ -5,7 +5,7 @@
 > [!NOTE]
 > **This is a free, independent, community-maintained list. Not affiliated with, endorsed by, or sponsored by Anthropic PBC.** "Claude," "Claude Code," and "Cowork" are trademarks of Anthropic PBC. Each plugin is the property of its respective owner. This list is published under the CC0 license shown in the badge above — public domain, free to copy, fork, redistribute.
 
-**Last updated:** November 2, 2026 | **Total plugins:** {{TOTAL}} | **Surfaces:** Claude Code ({{CC}}) · Cowork ({{COWORK}}) · both ({{BOTH}}) | **Categories:** {{NCAT}}
+**Last updated:** November 22, 2026 | **Total plugins:** {{TOTAL}} | **Surfaces:** Claude Code ({{CC}}) · Cowork ({{COWORK}}) · both ({{BOTH}}) | **Categories:** {{NCAT}}
 
 Plugins originated in Claude Code (October 2025) as packaged, versioned, shareable directories that bundle skills, MCP server references, slash commands, sub-agents, hooks, and LSP servers into a single installable unit. As of v2.1.129 (May 6, 2026), Anthropic runs the **Official Claude Plugins Directory** (`claude-plugins-official`) — a curated, vetted catalog auto-installed on Claude Code startup. Plugins also extend **Cowork**, Anthropic's agentic workspace, with role-class workflow bundles (Productivity, Design, Marketing, etc.) used by knowledge workers inside isolated VM environments.
 
@@ -25,7 +25,7 @@ This list is updated regularly. To contribute, see [CONTRIBUTING.md](CONTRIBUTIN
 >
 > The in-app directory also shows thousands of **Community** plugins pulled from public GitHub repos. This list does not track those: an entry must appear in the public Claude Plugins catalog at claude.com/plugins. If a plugin you expected is missing from the app, check its tag; Claude Code–only entries install from the CLI.
 >
-> *Scope note: Claude Code tags come from the `claude-plugins-official` manifest, plus partner marketplaces (e.g. `techwolf-ai/ai-first-toolkit`) for plugins in the public catalog but not the manifest. Cowork tags come from a search of the in-app directory for each plugin, last run November 2, 2026.*
+> *Scope note: Claude Code tags come from the `claude-plugins-official` manifest, plus partner marketplaces (e.g. `techwolf-ai/ai-first-toolkit`) for plugins in the public catalog but not the manifest. Cowork tags come from a search of the in-app directory for each plugin, last run November 2, 2026. Entries added on November 22, 2026 are tagged from the catalog records instead: Claude Code when the plugin is in the official manifest, Cowork when its plugin directory record lists the Cowork surface.*
 
 > [!IMPORTANT]
 > ### Plugin vs Connector vs MCP vs Custom Plugin
@@ -43,12 +43,11 @@ This list is updated regularly. To contribute, see [CONTRIBUTING.md](CONTRIBUTIN
 > Mental model: **Connector** = "Claude can call your API" (tool surface). **Plugin** = "Claude knows how to use your product" (workflow + tools + skills). **MCP** = the protocol both speak. Most partners ship both — a remote MCP server (connector) and a plugin that wraps it with skills and slash commands.
 
 > [!TIP]
-> ### Plugin of the Week — November 2, 2026
+> ### Plugin of the Week — November 22, 2026
 >
-> **Claude for Financial Advisors** · *Finance and Accounting*
+> **Xcode** · *Developer Workflows*
 >
-> The story this update is another vertical: Anthropic's **financial-services suite**. Claude for Financial Advisors headlines it, with ready-to-run Cowork workflows for client meeting prep, follow-ups, and briefs that pull live data from the tools an advisory firm already uses through connectors. The plugin holds no client data, and the advisor approves anything written back to another system. Around it, Anthropic's `financial-services` repo adds four role bundles (Equity Research, Financial Analysis, Investment Banking, Private Equity) and eleven single-task plugins, from Pitch Agent and Model Builder to GL Reconciler, Month-End Closer, KYC Screener, and Statement Auditor. Partners filled in the advisor desk: BlackRock Advisor Center, Vanguard Advisor Tools, Morningstar, Zocks, Wealthbox, Juniper Square, and Chronograph's GP and LP plugins. It is the largest reconcile in the list's history: **+181 plugins (347 → 523)**, drawn from the official manifest, Anthropic's public directory, and a plugin-by-plugin check of the in-app directory. That directory now carries most official-marketplace plugins too, so 193 Claude Code entries also picked up the Cowork tag. Five Cowork-only life-sciences plugins (10x Genomics, Instrument Data to Allotrope, Nextflow development, scvi-tools, Single-Cell RNA QC) were removed because they no longer appear in either catalog. Listed under Finance and Accounting below.
-
+> Apple now has a first-party plugin in the official marketplace. Xcode, published by Apple Inc. and added to `claude-plugins-official` on November 6, lets Claude Code build, run, and test schemes, render SwiftUI previews, drive simulators and devices, read build logs and diagnostics, and search Apple developer documentation. It is also packaged differently from most entries: the marketplace manifest does not point at a Git repo for it, it resolves the plugin by running `xcrun agent plugin path --plugin-format claude`, an Xcode command-line tool, and linking the path that command returns. The rest of this update is smaller than the last one: **+17 plugins and 5 removals (523 → 535)**. Anthropic added a manufacturing vertical (Claude for Manufacturing), a KYC operations bundle from its `financial-services` repo, Champion Kit, and Theme Examples. Partners added Infor Industry AI for Claude, AWS Continuum, Cortex AppSec from Palo Alto Networks, Opsera DevSecOps, Amadeus Travel Builder, Dataiku Headless, RingCentral, FullEnrich, NumbersGame, DoubleVerify, WeInc, and Orbit by Postman. Five entries were removed: Gumlet and Replo are now listed only as connectors, Airwallex Dev is gone from the manifest and both catalogs, and Scientific Problem Selection and Clinical Trial Protocol now appear in the app only as skills, not as standalone plugins. Listed under Developer Workflows below.
 ---
 
 ## Contents
