@@ -6713,6 +6713,18 @@
       "slug": "xcode",
       "description": "Work with Xcode projects from Claude Code to build, run, and test schemes, render SwiftUI previews, drive simulators and devices, read build logs and diagnostics, and search Apple developer documentation, by Apple.",
       "use_case": "Building and testing schemes, SwiftUI preview rendering, simulator runs."
+    },
+    {
+      "name": "Email Marketing & Pop Ups - Poptin",
+      "url": "https://claude.com/marketplace/plugins/poptin",
+      "category": "Marketing and Web",
+      "surfaces": [
+        "Cowork"
+      ],
+      "anthropic": false,
+      "slug": null,
+      "description": "Draft email marketing campaigns in Poptin, preview audience segments, and compare performance across existing popups and forms.",
+      "use_case": "Prepare a newsletter for review or compare signup popup conversion rates by device."
     }
   ]
 }
