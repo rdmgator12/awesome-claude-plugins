@@ -5,7 +5,7 @@
 > [!NOTE]
 > **This is a free, independent, community-maintained list. Not affiliated with, endorsed by, or sponsored by Anthropic PBC.** "Claude," "Claude Code," and "Cowork" are trademarks of Anthropic PBC. Each plugin is the property of its respective owner. This list is published under the CC0 license shown in the badge above — public domain, free to copy, fork, redistribute.
 
-**Last updated:** November 22, 2026 | **Total plugins:** 535 | **Surfaces:** Claude Code (331) · Cowork (468) · both (264) | **Categories:** 28
+**Last updated:** November 22, 2026 | **Total plugins:** 536 | **Surfaces:** Claude Code (331) · Cowork (469) · both (264) | **Categories:** 28
 
 Plugins originated in Claude Code (October 2025) as packaged, versioned, shareable directories that bundle skills, MCP server references, slash commands, sub-agents, hooks, and LSP servers into a single installable unit. As of v2.1.129 (May 6, 2026), Anthropic runs the **Official Claude Plugins Directory** (`claude-plugins-official`) — a curated, vetted catalog auto-installed on Claude Code startup. Plugins also extend **Cowork**, Anthropic's agentic workspace, with role-class workflow bundles (Productivity, Design, Marketing, etc.) used by knowledge workers inside isolated VM environments.
 
@@ -21,7 +21,7 @@ This list is updated regularly. To contribute, see [CONTRIBUTING.md](CONTRIBUTIN
 > Plugins run on two surfaces, and the surface tag on every entry tells you where each one is available:
 >
 > - **Claude Code** (the developer CLI) — the official marketplace (`claude-plugins-official`), auto-installed on startup, plus a few partner marketplaces whose plugins appear in the public catalog. Developer and infrastructure plugins dominate here: language servers, cloud (AWS/GCP/Azure/Oracle), databases, CI/CD, security, and code tooling. **331 of the entries below run here.**
-> - **Cowork** (the plugin directory inside the Claude app) — Anthropic's role and financial-services bundles, partner plugins submitted to the Anthropic Directory, and, as of November 2026, most official-marketplace plugins as well. **468 entries run here; 264 run on both.**
+> - **Cowork** (the plugin directory inside the Claude app) — Anthropic's role and financial-services bundles, partner plugins submitted to the Anthropic Directory, and, as of November 2026, most official-marketplace plugins as well. **469 entries run here; 264 run on both.**
 >
 > The in-app directory also shows thousands of **Community** plugins pulled from public GitHub repos. This list does not track those: an entry must appear in the public Claude Plugins catalog at claude.com/plugins. If a plugin you expected is missing from the app, check its tag; Claude Code–only entries install from the CLI.
 >
@@ -566,6 +566,7 @@ In the Claude app (Cowork), open **Customize → Plugins → Discover**, find th
 - [Content Studio](https://claude.com/marketplace/plugins/content-studio) - Manage thought-leadership content with a visual editor, skills, and utility scripts. *Use case: Thought-leadership drafting, content pipeline management, editorial review.* (Cowork)
 - [Customer.io](https://claude.com/marketplace/plugins/customer-io) - Official MCP connector plus skills and slash commands for Customer.io Journeys, Pipelines, Design Studio, and SDK setup. *Use case: Lifecycle messaging, journey building, SDK integration.* (Cowork)
 - [DoubleVerify](https://claude.com/marketplace/plugins/doubleverify) - Beta plugin for DoubleVerify's agentic capabilities, connecting to DV campaign performance data, insights, recommendations, and workflows. *Use case: Campaign performance reporting, insight summaries, recommendation review.* (Cowork)
+- [Email Marketing & Pop Ups - Poptin](https://claude.com/marketplace/plugins/poptin) **`A`** - Draft email marketing campaigns in Poptin, preview audience segments, and compare performance across existing popups and forms. *Use case: Prepare a newsletter for review or compare signup popup conversion rates by device.* (Cowork)
 - [Firecrawl](https://www.firecrawl.dev) - Convert websites to LLM-ready markdown or data with scraping, crawling, and structured extraction. *Use case: RAG-corpus building, structured site extraction, AI-friendly web data preparation.* (Claude Code, Cowork)
 - [Marketing](https://claude.com/marketplace/plugins/marketing) **`A`** - Create content, plan campaigns, and analyze performance across marketing channels with brand-voice consistency and competitor tracking. *Use case: Content authoring, campaign planning, brand-voice enforcement, competitor monitoring.* (Cowork)
 - [Nimble](https://nimbleway.com) - Web data toolkit for search, extract, map, crawl, and structured data agents. *Use case: Structured web data harvesting, SERP extraction, site mapping for crawl-aware AI agents.* (Claude Code, Cowork)
